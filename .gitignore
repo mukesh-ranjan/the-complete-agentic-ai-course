@@ -1,0 +1,138 @@
+# Personal Assistant Agent - .gitignore
+
+# Environment variables (NEVER commit API keys!)
+.env
+*.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+agent_*.log
+
+# Temporary files
+*.tmp
+temp/
+
+# Google Calendar credentials
+credentials.json
+token.json
+
+# Test outputs
+test_results/
+coverage/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Security - API Keys and Secrets (CRITICAL)
+*secret*
+*token*
+*.key
+*api_key*
+*password*
+config/secrets.py
+
+# HTML files (slides and documentation)
+*.html
+slides/
+
+# Markdown files (transcriptions and documentation) - excluding main README
+transcription/
+*.md
+!README.md
+
+# Email credentials and sensitive configs
+*email*
+*smtp*
+
+# Any backup files that might contain secrets
+*.bak
+*.backup
